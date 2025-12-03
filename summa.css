@@ -1,0 +1,22 @@
+.img1{
+        height: 500px;
+        width: 500px;
+        background-image: url("assets/12764.png");
+        background-color: bisque;
+        background-size: contain;
+        
+        background-position: center;
+        transition: 2s;
+        align-items: center;
+        margin-left: 30%;
+}
+
+.img1:hover{
+    
+    background-image: url("assets/12766.jpg");
+    height: 500px;
+    width: 500px;
+    border-radius: 50% ;
+    transform: scale(1.1) rotate(360deg);
+
+}

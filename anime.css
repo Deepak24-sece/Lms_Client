@@ -1,0 +1,27 @@
+.box{
+    display: grid;
+    grid-template-columns: 300px 200px 100px;
+    gap: 10px;
+}
+.box div{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+.vi-bg{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    height: 100vh;
+    width: 100vw;
+
+    object-fit: cover;
+}
+.text-section {
+    width: 100%;
+    padding: 40px;
+    background: rgb(113, 15, 233);
+    text-align: center;
+    font-size: 24px;
+}
